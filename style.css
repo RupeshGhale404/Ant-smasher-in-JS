@@ -1,0 +1,14 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow: hidden;
+}
+
+#canvas {
+    border: 1px solid black;
+    background: url("./background.jpg");
+    background-size: contain;
+}
